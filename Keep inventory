@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Modlarım</title>
+</head>
+<body>
+  <h1>Benim Minecraft Modlarım</h1>
+
+  <h2>İlk Modum</h2>
+  <p>Minecraft 1.20.1 için yapılmıştır.</p>
+  <a href="#">İndir</a>
+
+</body>
+</html>
